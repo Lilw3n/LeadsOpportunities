@@ -101,7 +101,7 @@ function block(file, entry, need, campaign) {
   out.push(
     '        <div class="form-wrap seo-copy seo-brief">\n          <h2>En bref</h2>\n' +
       (brief ? "          <p>" + esc(brief) + "</p>\n" : "") +
-      '          <p class="seo-brief-by">Par <a href="../agence-varangeville/">Wendy Buchet</a>, courtière en assurances depuis 2015 · ORIAS ' +
+      '          <p class="seo-brief-by">Par <a href="../agence-varangeville/">Wendy Buchet</a>, courtier en assurances depuis 2015 · ORIAS ' +
       ORGLIB.ORG.orias +
       " · Varangéville, près de Nancy. Étude gratuite, plusieurs assureurs comparés. <a href=\"../comment-ca-se-passe/\">Comment ça se passe, étape par étape</a>.</p>\n        </div>"
   );

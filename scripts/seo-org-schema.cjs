@@ -34,7 +34,7 @@ const AUTHOR = {
   "@type": "Person",
   "@id": SITE + "/#wendy-buchet",
   name: "Wendy Buchet",
-  jobTitle: "Courtière en assurances et en crédit",
+  jobTitle: "Courtier en assurances et en crédit",
   image: SITE + "/assets/team/wendy-buchet.jpg",
   hasCredential: {
     "@type": "EducationalOccupationalCredential",
@@ -146,7 +146,7 @@ function bylineHtml(prefix) {
   return (
     '<p class="seo-byline">Par <a href="' +
     (prefix || "/") +
-    'agence-varangeville/">Wendy Buchet</a>, courtière en assurances depuis 2015 · ORIAS ' +
+    'agence-varangeville/">Wendy Buchet</a>, courtier en assurances depuis 2015 · ORIAS ' +
     ORG.orias +
     " · Varangéville, près de Nancy</p>"
   );
@@ -160,7 +160,7 @@ function authorBlockHtml() {
   return (
     '<aside class="seo-author-box" itemscope itemtype="https://schema.org/Person">\n' +
     '  <p class="seo-author-kicker">Expertise · E-E-A-T</p>\n' +
-    '  <p><strong itemprop="name">Wendy Buchet</strong> — <span itemprop="jobTitle">courtière en assurances depuis 2015</span> (ORIAS ' +
+    '  <p><strong itemprop="name">Wendy Buchet</strong> — <span itemprop="jobTitle">courtier en assurances depuis 2015</span> (ORIAS ' +
     ORG.orias +
     "), cabinet <span itemprop=\"worksFor\">Leads Opportunities</span> à Varangéville / Nancy Métropole.</p>\n" +
     "  <p>Réponse humaine, devis gratuit sans engagement · <a href=\"mailto:" +
