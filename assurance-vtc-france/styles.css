@@ -567,3 +567,23 @@ body.avf {
 .avf-guides p { font-size: .92rem; color: var(--muted); margin: 0; }
 .avf-home-guides { background: var(--paper); color: var(--ink); }
 .avf-home-guides .avf-guides a { color: var(--ink); text-decoration: none; }
+
+/* Tableaux, auteur et contenu long de l'accueil */
+.avf-author { font-size: .88rem; color: var(--muted); margin: -.4rem 0 1rem; }
+.avf-author a { color: var(--muted); }
+.avf-table-wrap { overflow-x: auto; margin: .6rem 0 1.2rem; border: 1px solid #d6e0ee; border-radius: var(--radius); background: #fff; }
+.avf-table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .92rem; }
+.avf-table th, .avf-table td { text-align: left; vertical-align: top; padding: .65rem .8rem; border-bottom: 1px solid #e3e9f2; }
+.avf-table thead th { background: var(--fog); font-weight: 700; }
+.avf-table tbody tr:last-child th, .avf-table tbody tr:last-child td { border-bottom: 0; }
+.avf-home-content { background: #fff; color: var(--ink); }
+.avf-home-content .avf-article { padding-top: 2.2rem; }
+.avf-home-content .avf-article h2 { font-size: 1.45rem; }
+.avf-home-content .avf-article h3 { font-family: var(--font-display); font-size: 1.08rem; margin: 1.3rem 0 .4rem; }
+.avf-steps { counter-reset: s; list-style: none; padding: 0; margin: .6rem 0 1.2rem; }
+.avf-steps li { counter-increment: s; position: relative; padding: 0 0 .9rem 2.6rem; }
+.avf-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--teal); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .9rem; }
+.avf-author-box { display: flex; gap: 1rem; align-items: center; padding: 1.1rem 1.2rem; border-radius: var(--radius); background: var(--fog); border: 1px solid #d6e0ee; margin: 1.6rem 0; }
+.avf-author-box img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; flex: none; }
+.avf-author-box p { margin: 0; }
+@media (max-width: 520px) { .avf-author-box { flex-direction: column; align-items: flex-start; } }

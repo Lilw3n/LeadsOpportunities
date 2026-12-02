@@ -188,6 +188,301 @@ const GUIDES = [
       ["Faut-il une société pour s'assurer ?", "Non. Un micro-entrepreneur peut souscrire une assurance VTC à son nom."],
     ],
   },
+  {
+    slug: "rc-pro-vtc",
+    links: [["https://www.leadsopportunities.fr/comment-ca-se-passe/", "Comment se passe votre devis, étape par étape"]],
+    title: "RC Pro VTC : obligation, prix, garanties et différence avec l'assurance auto VTC",
+    h1: "RC Pro VTC : ce qu'elle couvre, ce qu'elle coûte, ce qu'elle ne remplace pas",
+    description:
+      "RC Pro VTC obligatoire : différence avec la RC circulation, ce qui est couvert, exclusions, plafonds, prix indicatif et chauffeur en rattachement. Devis gratuit par un courtier ORIAS.",
+    intro:
+      "Un chauffeur VTC a besoin de deux responsabilités civiles, et beaucoup les confondent. La RC circulation, incluse dans l'assurance auto VTC, paie les dommages causés pendant que le véhicule roule. La RC Pro (ou RC exploitation) couvre le reste de votre activité : ce qui arrive au client hors accident de la route, une erreur de prise en charge, un objet cassé. Les plateformes et l'administration demandent les deux.",
+    sections: [
+      {
+        h2: "RC Pro, RC exploitation, RC circulation : qui paie quoi",
+        table: {
+          head: ["Garantie", "Ce qu'elle couvre", "Exemple", "Où la trouver"],
+          rows: [
+            ["RC circulation « transport de personnes à titre onéreux »", "Dommages causés aux passagers et aux tiers par le véhicule en circulation", "Accrochage pendant une course, passager blessé", "Assurance auto VTC"],
+            ["RC exploitation (RC Pro)", "Dommages causés aux clients ou aux tiers hors circulation", "Portière ouverte sur un passant à l'arrêt, valise du client abîmée au chargement", "Contrat RC Pro VTC, parfois intégré à l'offre auto"],
+            ["RC professionnelle au sens strict", "Préjudice causé par une faute dans la prestation", "Client déposé au mauvais terminal qui rate son vol", "Contrat RC Pro, selon les garanties choisies"],
+            ["Défense et recours", "Frais pour vous défendre ou réclamer réparation", "Litige avec un client ou un tiers", "Option RC Pro ou protection juridique"],
+          ],
+        },
+        p: [
+          "En pratique, beaucoup d'assureurs vendent la RC exploitation et la RC professionnelle dans un même contrat appelé « RC Pro VTC ». Ce qui compte, c'est de vérifier que les deux volets figurent bien dans les conditions, et pas seulement le nom du produit.",
+        ],
+      },
+      {
+        h2: "Est-elle obligatoire ?",
+        p: [
+          "Oui. Le Code des transports impose à l'exploitant VTC de justifier d'une assurance de responsabilité civile professionnelle, et l'assurance auto doit couvrir le transport de personnes à titre onéreux. Sans ces deux justificatifs, l'inscription au registre des VTC et l'ouverture des comptes Uber, Bolt ou Heetch sont refusées.",
+          "La RC Pro ne remplace jamais l'assurance auto VTC : si vous n'avez que la RC Pro, un accident pendant une course n'est pas couvert. L'inverse est aussi vrai.",
+        ],
+      },
+      {
+        h2: "Ce que le contrat peut prendre en charge",
+        list: [
+          "Blessure d'un client en montant ou en descendant du véhicule à l'arrêt.",
+          "Bagages ou effets personnels du client endommagés pendant la manutention.",
+          "Dommage causé chez un tiers lors d'une prise en charge (portail, mobilier urbain) hors circulation.",
+          "Conséquences d'une erreur de prestation, si la garantie RC professionnelle est incluse.",
+          "Frais de défense en cas de réclamation, selon la formule.",
+        ],
+      },
+      {
+        h2: "Les exclusions fréquentes à lire avant de signer",
+        list: [
+          "Les dommages causés par le véhicule en circulation : ils relèvent de l'assurance auto.",
+          "Les retards simples sans faute prouvée, et les pertes d'objets non confiés au chauffeur.",
+          "Les amendes et sanctions administratives.",
+          "Les activités non déclarées : livraison de colis, location du véhicule à un autre chauffeur, transport de groupe au-delà de la capacité prévue.",
+          "Les dommages intentionnels et la conduite sous l'emprise d'alcool ou de stupéfiants.",
+        ],
+      },
+      {
+        h2: "Plafonds et franchises",
+        p: [
+          "Regardez trois chiffres : le plafond pour les dommages corporels, le plafond pour les dommages matériels et immatériels, et la franchise par sinistre. Un plafond bas ou une franchise élevée peut rendre un contrat bon marché peu utile le jour où un client réclame.",
+        ],
+      },
+      {
+        h2: "Combien coûte une RC Pro VTC ?",
+        p: [
+          "À titre indicatif, une RC Pro VTC seule coûte le plus souvent entre 100 € et 300 € par an pour un chauffeur indépendant. Le prix varie avec les plafonds, la franchise et votre chiffre d'affaires. L'assurance auto VTC, elle, se compte en milliers d'euros par an : c'est elle qui fait l'essentiel du budget.",
+        ],
+      },
+      {
+        h2: "Chauffeur en rattachement ou en société",
+        p: [
+          "Si vous roulez pour une société VTC (rattachement, location de carte), vérifiez qui est assuré : la RC Pro de la société couvre-t-elle nommément votre activité ? Sinon, prenez votre propre contrat. En SASU ou en EURL, c'est la société qui souscrit, au nom de la personne morale.",
+        ],
+      },
+    ],
+    faq: [
+      ["La RC Pro est-elle obligatoire pour un chauffeur VTC ?", "Oui. Elle est exigée pour exercer et vérifiée à l'inscription au registre et par les plateformes."],
+      ["Quelle différence avec l'assurance auto VTC ?", "L'assurance auto VTC couvre les dommages causés par le véhicule en circulation. La RC Pro couvre l'activité hors circulation : prise en charge, bagages, erreur de prestation."],
+      ["Les bagages des clients sont-ils couverts ?", "Souvent oui, pour les dommages pendant la manutention par le chauffeur, dans la limite du plafond. Les objets oubliés ou non confiés sont en général exclus."],
+      ["Mon véhicule est-il assuré par la RC Pro ?", "Non. La RC Pro ne couvre ni votre véhicule ni les accidents de la route : il faut une assurance auto VTC."],
+      ["L'attestation est-elle délivrée tout de suite ?", "Une fois le contrat accepté et le premier paiement fait, l'attestation est en général envoyée par e-mail, souvent le jour même."],
+      ["Puis-je avoir la RC Pro et l'auto VTC chez le même assureur ?", "Oui, certains assureurs proposent les deux. Ce n'est pas obligatoire : un courtier peut combiner deux contrats si c'est plus avantageux."],
+    ],
+  },
+  {
+    slug: "assurance-vtc-pas-cher",
+    title: "Assurance VTC pas chère : 9 leviers pour payer moins sans perdre l'attestation",
+    h1: "Assurance VTC pas chère : payer moins sans se mettre en danger",
+    description:
+      "Comment trouver une assurance VTC moins chère : franchise, paiement, véhicule, historique, garanties à garder, pièges des offres trop basses. Comparaison gratuite par un courtier ORIAS.",
+    intro:
+      "Une assurance VTC pèse lourd dans les charges d'un chauffeur. Il existe de vrais moyens de la faire baisser, et d'autres qui coûtent très cher le jour du sinistre. Voici ce qui marche, ce qu'il ne faut pas toucher, et comment repérer une offre trop belle.",
+    sections: [
+      {
+        h2: "Ce qui fait vraiment baisser le prix",
+        list: [
+          "Comparer plusieurs assureurs spécialisés VTC : les écarts pour un même profil dépassent souvent plusieurs centaines d'euros par an.",
+          "Fournir un relevé d'information complet de tous vos contrats auto, y compris personnels : sans lui, le tarif est calculé par défaut.",
+          "Choisir une franchise un peu plus haute, que vous pouvez réellement payer en cas de sinistre.",
+          "Payer à l'année quand c'est possible : le paiement mensuel coûte souvent un peu plus.",
+          "Choisir un véhicule moins exposé au vol et moins cher à réparer : hybride courante plutôt que berline premium.",
+          "Déclarer un stationnement de nuit sécurisé (garage, parking fermé) si c'est le cas.",
+          "Anticiper l'échéance d'un mois : on compare au calme au lieu de signer en urgence.",
+          "Ajuster les options au véhicule : un tous risques sur une voiture ancienne payée comptant n'a pas toujours de sens.",
+          "Garder un historique propre : chaque année sans sinistre responsable fait baisser le coefficient.",
+        ],
+      },
+      {
+        h2: "Ce qu'il ne faut jamais retirer",
+        list: [
+          "La RC circulation transport de personnes à titre onéreux : sans elle, pas d'attestation valable pour Uber, Bolt ou Heetch.",
+          "La RC Pro : elle est obligatoire pour exercer.",
+          "La protection du conducteur : vos propres blessures ne sont pas couvertes par la responsabilité civile.",
+        ],
+      },
+      {
+        h2: "Repérer une offre trop belle",
+        p: [
+          "Un prix très bas cache souvent une franchise de plusieurs milliers d'euros, un plafond réduit, une exclusion de la conduite de nuit ou un assureur qui ne renouvelle pas l'année suivante. Demandez toujours le document d'information (IPID) et comparez franchise et plafonds, pas seulement la prime.",
+          "Méfiez-vous aussi des contrats qui ne mentionnent pas clairement l'usage VTC : l'attestation sera refusée par les plateformes, et en cas d'accident l'assureur peut refuser de payer.",
+        ],
+      },
+      {
+        h2: "Pourquoi passer par un courtier coûte rarement plus cher",
+        p: [
+          "Le courtier est rémunéré par l'assureur, comme un agent. Il interroge plusieurs compagnies avec un seul dossier, connaît celles qui acceptent votre profil (débutant, résilié, véhicule en location) et vous évite de remplir dix formulaires. Vous restez libre de refuser toutes les propositions.",
+        ],
+      },
+    ],
+    faq: [
+      ["Quelle est l'assurance VTC la moins chère ?", "Il n'y en a pas une pour tout le monde : le prix dépend de la ville, du véhicule, de l'historique et des garanties. La seule façon de le savoir est de comparer plusieurs devis pour votre profil."],
+      ["Puis-je prendre une assurance au tiers en VTC ?", "Oui, si le véhicule vous appartient et que vous acceptez de payer vous-même ses réparations. En LOA ou LLD, le loueur impose presque toujours le tous risques."],
+      ["Peut-on changer d'assurance VTC en cours d'année ?", "Le plus simple est de changer à l'échéance annuelle, en respectant le préavis prévu au contrat (souvent deux mois). En cours d'année, c'est possible dans les cas prévus par le contrat ou la loi, par exemple la vente du véhicule ou l'arrêt de l'activité."],
+      ["Le prix baisse-t-il avec l'ancienneté VTC ?", "Oui, en général : une à deux années d'activité sans sinistre ouvrent l'accès à plus d'assureurs et à de meilleurs tarifs."],
+    ],
+  },
+  {
+    slug: "assurance-vtc-loa-lld-location",
+    title: "Assurance VTC en LOA, LLD ou location : ce que le loueur exige",
+    h1: "Assurance VTC d'un véhicule en LOA, LLD ou en location",
+    description:
+      "Véhicule VTC en LOA, LLD ou loué à la semaine : qui assure, garanties exigées par le loueur, perte financière, franchise. Ce qu'il faut vérifier avant de signer.",
+    intro:
+      "Une grande partie des chauffeurs VTC roulent avec un véhicule financé (LOA, LLD) ou loué à une société de location VTC. L'assurance ne fonctionne pas tout à fait comme pour une voiture achetée comptant : le loueur reste propriétaire et impose ses conditions.",
+    sections: [
+      {
+        h2: "LOA ou LLD : c'est vous qui assurez",
+        list: [
+          "Le contrat de financement impose en général une assurance tous risques avec l'usage VTC déclaré.",
+          "Le loueur doit souvent être indiqué comme propriétaire du véhicule sur le contrat.",
+          "Une garantie perte financière est fortement conseillée : en cas de vol ou de destruction, elle couvre l'écart entre l'indemnité de l'assureur et ce qui reste dû au loueur.",
+          "Vérifiez la franchise : c'est vous qui la payez, même si le véhicule ne vous appartient pas.",
+        ],
+      },
+      {
+        h2: "Location VTC à la semaine ou au mois",
+        p: [
+          "Les sociétés de location de véhicules VTC incluent parfois l'assurance dans le loyer. Lisez ce qui est réellement couvert : RC circulation à titre onéreux, dommages, franchise (souvent élevée), conducteurs autorisés. La RC Pro, elle, reste à votre charge si vous êtes indépendant.",
+          "Si l'assurance n'est pas incluse, il vous faut un contrat à votre nom qui accepte un véhicule loué : tous les assureurs ne le font pas.",
+        ],
+      },
+      {
+        h2: "Les pièces à prévoir",
+        list: [
+          "Le contrat de LOA, de LLD ou de location.",
+          "La carte grise (au nom du loueur) ou le certificat provisoire.",
+          "Votre permis, votre carte VTC et votre relevé d'information.",
+          "Le Kbis ou l'avis de situation INSEE de votre entreprise.",
+        ],
+      },
+    ],
+    faq: [
+      ["Le loueur peut-il imposer son assureur ?", "Il peut proposer une assurance, mais en LOA ou LLD vous restez en principe libre de choisir la vôtre si elle respecte les garanties exigées par le contrat."],
+      ["La perte financière est-elle obligatoire ?", "Pas toujours, mais sans elle un vol peut vous laisser plusieurs milliers d'euros à rembourser au loueur."],
+      ["Puis-je changer de véhicule loué en cours de contrat ?", "Oui : prévenez l'assureur avant de rouler avec le nouveau véhicule, puis mettez à jour l'attestation sur chaque plateforme."],
+    ],
+  },
+  {
+    slug: "assurance-societe-vtc-flotte",
+    title: "Assurance d'une société VTC : SASU, plusieurs véhicules, plusieurs chauffeurs",
+    h1: "Société VTC et plusieurs véhicules : comment s'assurer",
+    description:
+      "SASU, EURL, société avec plusieurs chauffeurs ou plusieurs véhicules VTC : contrat au nom de la société, flotte, RC Pro, conducteurs désignés. Devis gratuit par un courtier ORIAS.",
+    intro:
+      "Quand l'activité grandit, l'assurance change : le contrat passe au nom de la société, d'autres chauffeurs prennent le volant, un deuxième véhicule arrive. Mal organisé, cela crée des trous de garantie ; bien fait, cela simplifie la gestion et peut faire baisser le coût par véhicule.",
+    sections: [
+      {
+        h2: "SASU ou EURL avec un seul véhicule",
+        p: [
+          "Le contrat auto VTC et la RC Pro sont souscrits au nom de la société, qui est l'exploitant. Le dirigeant est désigné comme conducteur. L'attestation doit montrer la même raison sociale que celle enregistrée sur les plateformes.",
+        ],
+      },
+      {
+        h2: "Plusieurs chauffeurs sur un même véhicule",
+        list: [
+          "Chaque conducteur doit être déclaré à l'assureur avec son permis et son historique.",
+          "Un conducteur non déclaré peut entraîner une franchise majorée, voire un refus de garantie.",
+          "Les chauffeurs salariés sont couverts par la RC Pro de la société ; un chauffeur indépendant qui loue le véhicule doit avoir sa propre RC Pro.",
+        ],
+      },
+      {
+        h2: "À partir de plusieurs véhicules : le contrat flotte",
+        p: [
+          "Au-delà de quelques véhicules, un contrat flotte regroupe tout le parc dans un seul contrat, avec une seule échéance et un tarif calculé sur l'historique de la société. Les ajouts et retraits de véhicules se font par simple déclaration.",
+          "Un contrat flotte demande un suivi : déclarer chaque nouveau véhicule avant sa mise en circulation, transmettre la liste des conducteurs, suivre la sinistralité.",
+        ],
+      },
+    ],
+    faq: [
+      ["Puis-je assurer plusieurs véhicules VTC ?", "Oui, soit par un contrat par véhicule, soit par un contrat flotte quand le parc grandit."],
+      ["Un chauffeur en rattachement est-il couvert par ma RC Pro ?", "Seulement si le contrat le prévoit. Sinon, il doit avoir sa propre RC Pro."],
+      ["Le contrat flotte est-il moins cher ?", "Souvent par véhicule, à condition que la sinistralité du parc reste maîtrisée."],
+    ],
+  },
+  {
+    slug: "documents-assurance-vtc",
+    title: "Documents pour une assurance VTC : la liste complète pour un devis rapide",
+    h1: "Les documents à préparer pour votre assurance VTC",
+    description:
+      "Permis, carte VTC, relevé d'information, carte grise, Kbis, attestation de registre : la liste des pièces pour obtenir un devis puis une attestation d'assurance VTC rapidement.",
+    intro:
+      "Un devis VTC se fait vite si les bonnes pièces sont prêtes. Il en manque une, et tout attend. Voici la liste, et pourquoi chaque document est demandé.",
+    sections: [
+      {
+        h2: "Pour le devis",
+        list: [
+          "Permis de conduire (recto verso) : l'ancienneté du permis pèse sur le tarif.",
+          "Relevé d'information de vos contrats auto des 3 à 5 dernières années : c'est lui qui prouve votre bonus et vos sinistres.",
+          "Carte grise du véhicule, ou bon de commande et contrat de location s'il n'est pas encore livré.",
+          "Carte professionnelle VTC, ou attestation de réussite à l'examen si elle est en cours.",
+        ],
+      },
+      {
+        h2: "Pour la souscription",
+        list: [
+          "Justificatif d'entreprise : avis de situation INSEE, Kbis ou extrait du registre.",
+          "Pièce d'identité du titulaire ou du dirigeant.",
+          "RIB pour le prélèvement.",
+          "Inscription au registre des VTC, si déjà obtenue.",
+        ],
+      },
+      {
+        h2: "Après la signature",
+        p: [
+          "L'assureur émet l'attestation mentionnant le transport de personnes à titre onéreux et, le cas échéant, l'attestation de RC Pro. Téléversez-les sur chaque plateforme (Uber, Bolt, Heetch, FreeNow) dès réception, et gardez une copie dans le véhicule.",
+        ],
+      },
+    ],
+    faq: [
+      ["Comment obtenir mon relevé d'information ?", "Demandez-le à votre assureur actuel ou précédent, par e-mail ou dans votre espace client : il doit vous le remettre sous 15 jours."],
+      ["Je n'ai pas encore ma carte VTC, puis-je avoir un devis ?", "Oui, le devis peut être fait avant ; la souscription se cale sur la date où vous pourrez travailler."],
+      ["Faut-il des photos du véhicule ?", "Certains assureurs les demandent pour les garanties dommages, surtout pour un véhicule d'occasion."],
+    ],
+  },
+  {
+    slug: "assurance-vtc-paris-ile-de-france",
+    links: [
+      ["https://www.leadsopportunities.fr/assurance-vtc/paris/", "Assurance VTC à Paris : la page détaillée"],
+      ["https://www.leadsopportunities.fr/assurance-vtc/ile-de-france/", "Assurance VTC en Île-de-France"],
+      ["https://www.leadsopportunities.fr/assurance-vtc/aeroport-cdg/", "Chauffeur VTC à l'aéroport Charles-de-Gaulle"],
+    ],
+    title: "Assurance VTC à Paris et en Île-de-France : prix, aéroports, vol, attestation",
+    h1: "Assurance VTC à Paris et en Île-de-France",
+    description:
+      "Chauffeur VTC à Paris, en petite couronne ou aux aéroports CDG et Orly : pourquoi l'assurance coûte plus cher, garanties utiles, comment comparer. Devis gratuit, rappel rapide.",
+    intro:
+      "L'Île-de-France concentre une grande partie des chauffeurs VTC en France, et les tarifs d'assurance les plus élevés. Circulation dense, vols, sinistres plus fréquents : les assureurs le savent. Le bon contrat existe quand même, à condition de comparer avec les bons éléments.",
+    sections: [
+      {
+        h2: "Pourquoi c'est plus cher à Paris",
+        list: [
+          "Fréquence des accrochages plus élevée en circulation dense.",
+          "Vols et dégradations plus nombreux, surtout pour les hybrides prisées.",
+          "Coût des réparations et des immobilisations plus élevé.",
+          "Kilométrage annuel souvent important avec les courses aéroport.",
+        ],
+      },
+      {
+        h2: "Les garanties qui comptent en Île-de-France",
+        list: [
+          "Vol et tentative de vol, avec une franchise que vous pouvez payer.",
+          "Véhicule de remplacement ou perte d'exploitation : une semaine sans voiture coûte cher.",
+          "Bris de glace et assistance 0 km.",
+          "Protection du conducteur.",
+        ],
+      },
+      {
+        h2: "Ce qui aide à obtenir un meilleur tarif",
+        p: [
+          "Un stationnement de nuit en parking fermé, un relevé d'information propre et un véhicule moins exposé au vol font une vraie différence. Domicilier l'activité ailleurs que là où vous vivez réellement n'est pas une solution : une fausse déclaration peut annuler le contrat.",
+        ],
+      },
+    ],
+    faq: [
+      ["Combien coûte une assurance VTC à Paris ?", "Souvent dans le haut de la fourchette nationale, parfois au-delà de 3 000 € par an selon le profil et le véhicule. Seul un devis personnalisé donne le vrai prix."],
+      ["Travaillez-vous avec des chauffeurs franciliens à distance ?", "Oui. Tout se fait par téléphone, e-mail et signature électronique, quelle que soit votre ville."],
+      ["Les courses aéroport changent-elles le contrat ?", "Non, mais le kilométrage et les heures de nuit entrent dans l'évaluation du risque : déclarez votre activité réelle."],
+    ],
+  },
 ];
 
 function esc(s) {
@@ -223,7 +518,7 @@ function header() {
     <div class="avf-top">
       <div class="avf-brand-block">
         <a class="avf-brand" href="/">Assurance <span>VTC</span> France</a>
-        <p class="avf-byline">par <a href="https://www.leadsopportunities.fr/">leadsopportunities.fr</a> · <a href="https://www.leadsopportunities.fr/agence-varangeville/">Wendy Buchet</a>, courtière ORIAS 15005935 depuis 2015</p>
+        <p class="avf-byline">par <a href="https://www.leadsopportunities.fr/">leadsopportunities.fr</a> · <a href="https://www.leadsopportunities.fr/agence-varangeville/">Wendy Buchet</a>, courtier ORIAS 15005935</p>
       </div>
       <a class="avf-nav-cta" href="/#devis-vtc">Devis VTC</a>
     </div>
@@ -267,7 +562,8 @@ function guidePage(g) {
     inLanguage: "fr-FR",
     dateModified: TODAY,
     mainEntityOfPage: url,
-    publisher: { "@type": "Organization", name: "Leads Opportunities", url: "https://www.leadsopportunities.fr/" },
+    author: { "@type": "Person", "@id": "https://www.leadsopportunities.fr/#wendy-buchet", name: "Wendy Buchet", jobTitle: "Courtier en assurances (ORIAS 15005935)", url: "https://www.leadsopportunities.fr/agence-varangeville/" },
+    publisher: { "@type": "InsuranceAgency", "@id": "https://www.leadsopportunities.fr/#organization", name: "Leads Opportunities", url: "https://www.leadsopportunities.fr/" },
   };
   const crumbsLd = {
     "@context": "https://schema.org",
@@ -282,12 +578,16 @@ function guidePage(g) {
     .map((s) => {
       let html = `      <h2>${esc(s.h2)}</h2>\n`;
       (s.p || []).forEach((p) => (html += `      <p>${esc(p)}</p>\n`));
+      if (s.table) {
+        html += `      <div class="avf-table-wrap"><table class="avf-table">\n        <thead><tr>${s.table.head.map((c) => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead>\n        <tbody>\n${s.table.rows.map((r) => `          <tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join("")}</tr>`).join("\n")}\n        </tbody>\n      </table></div>\n`;
+      }
       if (s.list) html += `      <ul class="avf-list">\n${s.list.map((li) => `        <li>${esc(li)}</li>`).join("\n")}\n      </ul>\n`;
       return html;
     })
     .join("");
-  const others = GUIDES.filter((o) => o.slug !== g.slug)
-    .map((o) => `        <li><a href="/guide/${o.slug}">${esc(o.h1)}</a></li>`)
+  const others = (g.links || [])
+    .map(([href, text]) => `        <li><a href="${href}">${esc(text)}</a></li>`)
+    .concat(GUIDES.filter((o) => o.slug !== g.slug).map((o) => `        <li><a href="/guide/${o.slug}">${esc(o.h1)}</a></li>`))
     .join("\n");
   return `<!doctype html>
 <html lang="fr">
@@ -316,6 +616,7 @@ ${header()}
     <nav class="avf-crumbs" aria-label="Fil d'Ariane"><a href="/">Accueil</a> › <a href="/guide/">Guides VTC</a></nav>
     <article>
       <h1>${esc(g.h1)}</h1>
+      <p class="avf-author">Par <a href="https://www.leadsopportunities.fr/agence-varangeville/">Wendy Buchet</a>, courtier en assurances ORIAS 15005935 · mis à jour le ${TODAY.split("-").reverse().join("/")}</p>
       <p class="avf-intro">${esc(g.intro)}</p>
 ${body}${cta()}
       <h2>Questions fréquentes</h2>
@@ -345,8 +646,8 @@ function hubPage() {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Guides assurance VTC : prix, attestation Uber, garanties, résilié | Assurance VTC France</title>
-  <meta name="description" content="Tout comprendre de l'assurance VTC : prix, attestation pour Uber Bolt Heetch, garanties, résiliation et malus, démarrage d'activité. Par un courtier ORIAS." />
+  <title>Guides assurance VTC : RC Pro, prix, attestation Uber, LOA, société | Assurance VTC France</title>
+  <meta name="description" content="Tout comprendre de l'assurance VTC : RC Pro, prix, attestation Uber Bolt Heetch, garanties, LOA et location, société et flotte, résiliation. Par un courtier ORIAS." />
   <meta name="robots" content="index,follow" />
   <link rel="canonical" href="${url}" />
 ${HEAD_TRACKING}
