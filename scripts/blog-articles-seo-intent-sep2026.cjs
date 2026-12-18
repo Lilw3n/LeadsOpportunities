@@ -41,7 +41,7 @@ module.exports = [
       {
         type: "p",
         text:
-          "Contact direct : <a href=\"mailto:contact@leadsopportunities.fr?subject=Courtier%20mutuelle%20sant%C3%A9%20Nancy\"><strong>contact@leadsopportunities.fr</strong></a> — Wendy Buchet, courtier, téléphone <a href=\"tel:+33651366222\">06 51 36 62 22</a>. Réponse humaine, devis <strong>gratuit et sans engagement</strong>.",
+          "Contact direct : <a href=\"mailto:contact@leadsopportunities.fr?subject=Courtier%20mutuelle%20sant%C3%A9%20Nancy\"><strong>contact@leadsopportunities.fr</strong></a> — Wendy Buchet, courtier, téléphone <a href=\"tel:+33749066679\">07 49 06 66 79</a>. Réponse humaine, devis <strong>gratuit et sans engagement</strong>.",
       },
       { type: "h2", text: "Pourquoi passer par un courtier mutuelle à Nancy ?" },
       {
@@ -123,7 +123,7 @@ module.exports = [
       {
         type: "p",
         text:
-          "Pour un devis personnalisé, écrivez à <a href=\"mailto:contact@leadsopportunities.fr?subject=Devis%20mutuelle%20sant%C3%A9%20sans%20engagement\"><strong>contact@leadsopportunities.fr</strong></a> (pièce jointe possible : avis d’échéance) ou appelez le <a href=\"tel:+33651366222\">06 51 36 62 22</a>.",
+          "Pour un devis personnalisé, écrivez à <a href=\"mailto:contact@leadsopportunities.fr?subject=Devis%20mutuelle%20sant%C3%A9%20sans%20engagement\"><strong>contact@leadsopportunities.fr</strong></a> (pièce jointe possible : avis d’échéance) ou appelez le <a href=\"tel:+33749066679\">07 49 06 66 79</a>.",
       },
       { type: "h2", text: "Comment ça se passe en pratique ?" },
       {
@@ -198,7 +198,7 @@ module.exports = [
       {
         type: "p",
         text:
-          "Pour recevoir un tableau comparatif adapté à votre flotte et votre zone (IDF, Nancy, province) : <a href=\"mailto:contact@leadsopportunities.fr?subject=Comparatif%20assurance%20VTC%20ind%C3%A9pendant\"><strong>contact@leadsopportunities.fr</strong></a> · <a href=\"tel:+33651366222\">06 51 36 62 22</a>.",
+          "Pour recevoir un tableau comparatif adapté à votre flotte et votre zone (IDF, Nancy, province) : <a href=\"mailto:contact@leadsopportunities.fr?subject=Comparatif%20assurance%20VTC%20ind%C3%A9pendant\"><strong>contact@leadsopportunities.fr</strong></a> · <a href=\"tel:+33749066679\">07 49 06 66 79</a>.",
       },
       { type: "h2", text: "Les 6 postes à aligner dans tout comparatif VTC" },
       {
@@ -269,7 +269,7 @@ module.exports = [
       {
         type: "p",
         text:
-          "Étude gratuite de votre projet : <a href=\"mailto:contact@leadsopportunities.fr?subject=%C3%89tude%20cr%C3%A9dit%20immobilier\"><strong>contact@leadsopportunities.fr</strong></a> · <a href=\"tel:+33651366222\">06 51 36 62 22</a>. Précisez ville du bien, apport, revenus et délai souhaité (compromis, offre…).",
+          "Étude gratuite de votre projet : <a href=\"mailto:contact@leadsopportunities.fr?subject=%C3%89tude%20cr%C3%A9dit%20immobilier\"><strong>contact@leadsopportunities.fr</strong></a> · <a href=\"tel:+33749066679\">07 49 06 66 79</a>. Précisez ville du bien, apport, revenus et délai souhaité (compromis, offre…).",
       },
       { type: "h2", text: "1. Stabiliser le besoin (avant la banque)" },
       {

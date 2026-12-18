@@ -208,7 +208,7 @@ assert(queue[0].origin.indexOf("landing_form") >= 0 && queue[0].origin.indexOf("
 
 var kept = require("../api/_lib/lead-article").buildCallQueue([
   { id: "exemple", source: "landing_form", vertical: "vtc", phone: "0612345678", status: "new", questionnaire_step: 2, payload: {} },
-  { id: "cabinet", source: "landing_form", vertical: "sante", phone: "06 51 36 62 22", status: "new", questionnaire_step: 2, payload: {} },
+  { id: "cabinet", source: "landing_form", vertical: "sante", phone: "07 49 06 66 79", status: "new", questionnaire_step: 2, payload: {} },
   { id: "court", source: "landing_form", vertical: "auto", phone: "+3363258758", status: "new", questionnaire_step: 2, payload: {} },
   { id: "caledonie", source: "landing_form", landing_slug: "commerce", phone: ",+68788811983", status: "new", created_at: "2026-10-17T09:00:00.000Z", questionnaire_step: 2, payload: {} },
   { id: "client", source: "landing_form", vertical: "vtc", phone: "06 67 26 63 09", status: "new", created_at: "2026-10-17", questionnaire_step: 2, payload: { firstName: "Inès" } },

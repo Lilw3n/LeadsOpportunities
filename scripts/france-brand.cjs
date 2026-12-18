@@ -96,10 +96,10 @@ function googleSiteVerificationMeta() {
 }
 
 /** Numéro professionnel officiel leadsopportunities.fr */
-const PHONE_NATIONAL = "0651366222";
-const PHONE_DISPLAY = "06 51 36 62 22";
-const PHONE_E164 = "+33651366222";
-const PHONE_TEL = "tel:+33651366222";
+const PHONE_NATIONAL = "0749066679";
+const PHONE_DISPLAY = "07 49 06 66 79";
+const PHONE_E164 = "+33749066679";
+const PHONE_TEL = "tel:+33749066679";
 
 const HOME_TITLE = "Courtier assurance, mutuelle & credit | Nancy — Leads Opportunities";
 const HOME_DESCRIPTION =

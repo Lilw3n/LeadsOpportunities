@@ -11,7 +11,7 @@ const ORG = {
   url: SITE + "/",
   logo: SITE + "/og-default.svg",
   email: "contact@leadsopportunities.fr",
-  phone: "+33651366222",
+  phone: "+33749066679",
   siren: "810571513",
   orias: "15005935",
   foundingDate: "2015-04-01",
@@ -169,7 +169,7 @@ function authorBlockHtml() {
     ORG.email +
     '</a> · <a href="tel:' +
     ORG.phone +
-    '">06 51 36 62 22</a></p>\n' +
+    '">07 49 06 66 79</a></p>\n' +
     "</aside>\n"
   );
 }
