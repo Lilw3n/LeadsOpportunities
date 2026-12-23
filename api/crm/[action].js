@@ -40,6 +40,7 @@ const ROUTES = {
   "leads-acquisition": () => require("../_lib/routes/crm-leads-acquisition"),
   "leads-hub": () => require("../_lib/routes/crm-leads-hub"),
   "leads-import": () => require("../_lib/routes/crm-leads-import"),
+  "risk-profile": () => require("../_lib/routes/crm-risk-profile"),
   "lead-lifecycle": () => require("../_lib/routes/crm-lead-lifecycle"),
   "leads-sources": () => require("../_lib/routes/crm-leads-sources"),
   "traffic-stats": () => require("../_lib/routes/crm-traffic-stats"),
