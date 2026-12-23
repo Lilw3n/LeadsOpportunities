@@ -31,6 +31,24 @@ function ageFromDob(dob) {
   return age;
 }
 
+// Valeurs texte des formulaires (« 0.51 a 0.65 », « Plus de 2.00 », « 1 sinistre (responsable) »).
+function parseBonusMalus(v) {
+  if (v == null || v === "") return null;
+  var s = String(v).replace(",", ".").toLowerCase();
+  if (/plus de\s*2/.test(s)) return 2.5;
+  var nums = s.match(/\d+(?:\.\d+)?/g);
+  if (!nums) return null;
+  return parseFloat(nums[nums.length - 1]); // borne haute : estimation prudente
+}
+
+function parseClaims(v) {
+  if (v == null || v === "") return null;
+  var s = String(v).toLowerCase();
+  if (/aucun/.test(s)) return 0;
+  var n = s.match(/\d+/);
+  return n ? parseInt(n[0], 10) : null;
+}
+
 function normalizeAnswers(raw) {
   raw = raw || {};
   var vertical = String(raw.vertical || raw.need || "vtc").toLowerCase().replace(/_/g, "-");
@@ -46,8 +64,12 @@ function normalizeAnswers(raw) {
     journey: raw.journey || raw.formJourney || "full",
     age: age,
     licenseYears: licenseYears != null ? Math.floor(licenseYears) : null,
-    bonusMalus: raw.bonusMalus != null && raw.bonusMalus !== "" ? parseFloat(raw.bonusMalus) : null,
-    claimsCount36: raw.claimsCount36 != null && raw.claimsCount36 !== "" ? parseInt(raw.claimsCount36, 10) : raw.claims36 != null ? parseInt(raw.claims36, 10) : null,
+    bonusMalus: parseBonusMalus(raw.bonusMalus),
+    claimsCount36: parseClaims(raw.claimsCount36 != null && raw.claimsCount36 !== "" ? raw.claimsCount36 : raw.claims36 != null ? raw.claims36 : raw.claims3y),
+    cancelled: raw.cancelledBefore ? !/^non/i.test(String(raw.cancelledBefore)) : null,
+    cancelledReason: raw.cancelledBefore || null,
+    licenseSuspension: raw.licenseSuspension ? !/^non/i.test(String(raw.licenseSuspension)) : null,
+    alcoholTest: raw.alcoholTest ? !/^non/i.test(String(raw.alcoholTest)) : null,
     vehicleValue: raw.vehicleValue != null ? parseFloat(raw.vehicleValue) : null,
     household: raw.household || raw.profile || null,
     level: raw.coverageLevel || raw.level || null,
@@ -154,6 +176,16 @@ function computeEligibility(raw) {
     var r = evalRule(rule, data);
     if (r) hits.push(r);
   });
+
+  // Antécédents aggravés : jamais bloquants pour la demande, orientés vers les assureurs spécialisés.
+  if (data.cancelled) {
+    hits.push({ id: "antecedent-resiliation", code: "RESILIE", severity: "warning",
+      message: "Résiliation par un précédent assureur : nous consultons des assureurs spécialisés en profils résiliés." });
+  }
+  if (data.licenseSuspension || data.alcoholTest) {
+    hits.push({ id: "antecedent-permis", code: "PERMIS", severity: "warning",
+      message: "Suspension de permis ou contrôle positif : étude au cas par cas avec nos partenaires risques aggravés." });
+  }
 
   var blockers = hits.filter(function (h) {
     return h.severity === "block";

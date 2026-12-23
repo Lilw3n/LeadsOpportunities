@@ -506,8 +506,11 @@
         }
         if (validationHint) validationHint.hidden = true;
         var nextIdx = adjacentVisibleStep(steps, idx, 1);
-        var gate =
-          stepNameAt(idx) === "conducteur" || stepNameAt(idx) === "3" || steps[idx].querySelector('[name="driverDob"]');
+        // Éligibilité testée une fois les antécédents saisis (bonus-malus, sinistres, résiliation).
+        var hasAntecedents = steps.some(function (s) { return s.getAttribute("data-step-name") === "antecedents"; });
+        var gate = hasAntecedents
+          ? stepNameAt(idx) === "antecedents"
+          : stepNameAt(idx) === "conducteur" || stepNameAt(idx) === "3" || steps[idx].querySelector('[name="driverDob"]');
         if (gate) {
           runEligibilityGate().then(function () {
             showStep(nextIdx);
