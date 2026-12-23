@@ -147,7 +147,7 @@
                 <div class="wizard-progress-fill"></div>
               </div>
               <div class="wizard-meta">
-                <span>Parcours guide</span>
+                <span>Parcours guidé</span>
                 <span class="wizard-step-counter">Étape 1 / 6</span>
               </div>
             </div>
@@ -187,7 +187,7 @@
                   <input id="vehicleBrand" name="vehicleBrand" placeholder="Ex. Mercedes, Tesla, Toyota..." />
                 </div>
                 <div class="field">
-                  <label for="vehicleModel">Modele</label>
+                  <label for="vehicleModel">Modèle</label>
                   <input id="vehicleModel" name="vehicleModel" placeholder="Ex. Classe E, Model 3, Camry..." />
                 </div>
                 <div class="field">
@@ -201,12 +201,12 @@
                     <option>8 CV</option>
                     <option>9 CV</option>
                     <option>10 CV</option>
-                    <option>11 a 15 CV</option>
+                    <option>11 à 15 CV</option>
                     <option>Plus de 15 CV</option>
                   </select>
                 </div>
                 <div class="field">
-                  <label for="vehicleFirstReg">Date de 1ere mise en circulation</label>
+                  <label for="vehicleFirstReg">Date de 1re mise en circulation</label>
                   <input id="vehicleFirstReg" name="vehicleFirstReg" type="month" />
                 </div>
                 <div class="field">
@@ -214,9 +214,9 @@
                   <select id="vehicleAcquisition" name="vehicleAcquisition">
                     <option value="">Sélectionnez</option>
                     <option>Achat comptant</option>
-                    <option>Credit auto</option>
-                    <option>LOA (Location avec Option d'Achat)</option>
-                    <option>LLD (Location Longue Durée)</option>
+                    <option>Crédit auto</option>
+                    <option>LOA (location avec option d'achat)</option>
+                    <option>LLD (location longue durée)</option>
                     <option>Leasing</option>
                   </select>
                 </div>
@@ -357,40 +357,40 @@
               </div>
             </section>
 
-            <!-- ETAPE 4 : Antecedents d'assurance -->
+            <!-- ETAPE 4 : Antécédents d'assurance -->
             <section class="wizard-step" data-wizard-step="4" data-step-name="antecedents" hidden>
-              <h3>Antecedents d'assurance</h3>
-              <p class="small" style="margin-top:0;margin-bottom:14px;">Ces informations sont indispensables pour obtenir un tarif precis. Repondez honnetement : une fausse declaration peut entrainer la nullite du contrat.</p>
+              <h3>Antécédents d'assurance</h3>
+              <p class="small" style="margin-top:0;margin-bottom:14px;">Ces informations sont indispensables pour obtenir un tarif précis. Répondez honnêtement : une fausse déclaration peut entraîner la nullité du contrat.</p>
               <div class="grid">
                 <div class="field">
                   <label for="bonusMalus">Coefficient bonus-malus actuel (CRM)</label>
                   <select id="bonusMalus" name="bonusMalus">
                     <option value="">Sélectionnez</option>
                     <option>0.50 (bonus maximum)</option>
-                    <option>0.51 a 0.65</option>
-                    <option>0.66 a 0.80</option>
-                    <option>0.81 a 0.99</option>
+                    <option>0.51 à 0.65</option>
+                    <option>0.66 à 0.80</option>
+                    <option>0.81 à 0.99</option>
                     <option>1.00 (neutre / debutant)</option>
-                    <option>1.01 a 1.25 (malus)</option>
-                    <option>1.26 a 2.00 (malus important)</option>
-                    <option>Plus de 2.00 (malus tres eleve)</option>
+                    <option>1.01 à 1.25 (malus)</option>
+                    <option>1.26 à 2.00 (malus important)</option>
+                    <option>Plus de 2.00 (malus très élevé)</option>
                     <option>Je ne connais pas mon CRM</option>
                   </select>
                 </div>
                 <div class="field">
-                  <label for="cancelledBefore">Avez-vous ete resilie par un assureur ?</label>
+                  <label for="cancelledBefore">Avez-vous été résilié par un assureur ?</label>
                   <select id="cancelledBefore" name="cancelledBefore">
                     <option value="">Sélectionnez</option>
                     <option>Non, jamais</option>
                     <option>Oui, pour non-paiement</option>
                     <option>Oui, pour sinistres</option>
-                    <option>Oui, pour fausse declaration</option>
+                    <option>Oui, pour fausse déclaration</option>
                     <option>Oui, pour suspension de permis</option>
                     <option>Oui, autre motif</option>
                   </select>
                 </div>
                 <div class="field">
-                  <label for="claims3y">Sinistres declares (3 dernieres annees)</label>
+                  <label for="claims3y">Sinistres déclarés (3 dernières années)</label>
                   <select id="claims3y" name="claims3y">
                     <option value="">Sélectionnez</option>
                     <option>Aucun sinistre</option>
@@ -412,7 +412,7 @@
                   </select>
                 </div>
                 <div class="field">
-                  <label for="alcoholTest">Condamnation alcoolemie / stupefiants ?</label>
+                  <label for="alcoholTest">Condamnation alcoolémie / stupéfiants ?</label>
                   <select id="alcoholTest" name="alcoholTest">
                     <option value="">Sélectionnez</option>
                     <option>Non</option>
@@ -423,6 +423,11 @@
                 <div class="field">
                   <label for="currentInsurer">Assureur actuel (si existant)</label>
                   <input id="currentInsurer" name="currentInsurer" data-optional placeholder="Ex. Allianz, AXA, Macif..." />
+                </div>
+                <div class="field">
+                  <label for="currentExpiry">Échéance de votre contrat actuel</label>
+                  <input id="currentExpiry" name="currentExpiry" type="month" data-optional />
+                  <span class="small">Pour vous proposer mieux avant la date limite de résiliation.</span>
                 </div>
               </div>
             </section>
@@ -489,8 +494,8 @@
             </section>
 
             <!-- ETAPE 6 : Coordonnees completes -->
-            <section class="wizard-step" data-wizard-step="6" data-step-name="coordonnees" hidden>
-              <h3>Vos coordonnees</h3>
+            <section class="wizard-step" data-wizard-step="6" data-step-name="coordonnées" hidden>
+              <h3>Vos coordonnées</h3>
               <div class="grid">
                 <div class="field">
                   <label for="civility">Civilite</label>
@@ -523,9 +528,9 @@
               </div>
             </section>
 
-            <!-- ETAPE 7 : Couverture souhaitee et finalisation -->
+            <!-- ETAPE 7 : Couverture souhaitée et finalisation -->
             <section class="wizard-step" data-wizard-step="7" data-step-name="contact" hidden>
-              <h3>Couverture souhaitee et finalisation</h3>
+              <h3>Couverture souhaitée et finalisation</h3>
               <div class="grid">
                 <div class="field">
                   <label for="coverLevel">Niveau de couverture souhaite</label>
