@@ -109,6 +109,16 @@
     </section>
     <div id="contactActionsMount"></div>
     <div id="contactKpis" class="contact-kpis"></div>
+    <section class="panel risk-profile-panel" id="riskProfilePanel" data-crm-section="riskProfile">
+      <div class="panel-head">
+        <h2>Profil risque (lecture des pièces)</h2>
+        <button type="button" class="btn btn-primary btn-sm" id="rpAnalyze">Analyser les pièces</button>
+      </div>
+      <p class="muted" style="margin:0 0 10px;font-size:.86rem">Relevé d'information, permis, carte VTC, carte grise, Kbis… L'IA lit les PDF et photos du dossier Drive et en tire les antécédents. Vous pouvez aussi ajouter des fichiers ici sans les enregistrer.</p>
+      <label class="btn btn-ghost btn-sm" style="cursor:pointer">+ Ajouter des pièces<input type="file" id="rpFiles" accept="application/pdf,image/*" multiple hidden /></label>
+      <span id="rpFilesInfo" class="muted" style="font-size:.82rem"></span>
+      <div id="riskProfileMount" style="margin-top:12px"><p class="muted">Chargement…</p></div>
+    </section>
     <section class="panel contact-events contact-events--wide" id="contactEventsPanel">
       <div class="panel-head">
         <h2>Événements &amp; suivi</h2>
@@ -297,6 +307,7 @@
   <script src="./js/crm-immo-tour-requests.js"></script>
   <script src="./js/crm-contact-tour.js"></script>
   <script src="./js/crm-contact-actions.js"></script>
+  <script src="./js/crm-risk-profile.js"></script>
   <script src="./crm-contact.js"></script>
   <script src="./js/admin-nav.js"></script>
 </body>

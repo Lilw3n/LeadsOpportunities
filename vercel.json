@@ -298,6 +298,9 @@
     "api/dashboard/[action].js": {
       "maxDuration": 60
     },
+    "api/crm/[action].js": {
+      "maxDuration": 60
+    },
     "api/webhooks/[action].js": {
       "maxDuration": 60
     }
